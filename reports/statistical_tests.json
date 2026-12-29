@@ -1,0 +1,35 @@
+{
+  "cancellation_seller_vs_amazon": {
+    "test": "chi-square",
+    "seller_rate": 0.1747,
+    "amazon_rate": 0.1279,
+    "p_value": 1.2682958394023042e-108,
+    "cramers_v": 0.062,
+    "odds_ratio": 1.44
+  },
+  "same_gap_after_controls": {
+    "test": "logistic regression",
+    "controls": "category, state, month, size",
+    "odds_ratio": 1.45,
+    "ci_95": [
+      1.41,
+      1.5
+    ]
+  },
+  "order_value_b2b_vs_b2c": {
+    "test": "Mann-Whitney U",
+    "median_b2b": 689.0,
+    "median_b2c": 641.0,
+    "p_value": 0.00045028277640810923,
+    "rank_biserial": 0.076
+  },
+  "daily_sales_trend": {
+    "test": "OLS with weekday effects, HAC errors",
+    "inr_per_day": -2369,
+    "ci_95": [
+      -3412,
+      -1327
+    ],
+    "p_value": 8.390859472282884e-06
+  }
+}
